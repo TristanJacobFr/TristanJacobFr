@@ -21,7 +21,7 @@ I enjoy building software from the ground up, understanding how systems work int
 
 ### 🧰 What I'm currently working on
 
-- **[Droply](https://cataas.com/cat/cute/says/Meow)** — A lightweight, self-hostable file-sharing platform designed for simple file transfers through temporary links. *(Coming soon...)*
+- **[Droply](https://droply-dev.duckdns.org/)** — A lightweight, self-hostable file-sharing platform designed for simple file transfers through temporary links. *(Coming soon...)*
 
 ### 🎯 What I'm working towards
 
